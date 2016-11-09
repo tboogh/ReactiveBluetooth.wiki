@@ -27,12 +27,12 @@ Welcome to the ReactiveBluetooth wiki!
 | LG V10 (AT&T) | 5.1.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
 | LG V10 (T-Mobile) | 5.1.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
 | Mlais M7 | 5.0 | &#10004; | &#10004; | &#10004; | | &#10004; |
-| Motorola DROID Turbo (Verizon) | 5.1 | | &#10004; | | &#10004; |
+| Motorola DROID Turbo (Verizon) | 5.1 | | | &#10004; | | &#10004; |
 | Motorola DROID Turbo 2 (Verizon) | 5.1.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
 | Motorola Moto E - 2nd Gen | 5.0.2 | | | &#10004; | | &#10004; |
 | Motorola Moto G - 2nd Gen | 5.0.2 | | | &#10004; | | &#10004; |
 | Motorola Moto G - 3rd Gen | 5.1.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
-| Motorola Moto X (Verizon) | 5.1 | | | &#10004; | &#10004; | |
+| Motorola Moto X (Verizon) | 5.1 | | | &#10004; | | &#10004; |
 | Motorola Nexus 6 | 5.0 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
 | Samsung Galaxy A5 | 5.0.2 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
 | Samsung Galaxy E5 | 5.1.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
@@ -48,4 +48,4 @@ Welcome to the ReactiveBluetooth wiki!
 | Samsung Galaxy S6 Edge (Verizon) | 5.0.2 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
 | Samsung Galaxy S6 Edge+ (AT&T) | 5.1.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
 | Samsung Galaxy S6 Edge+ (T-Mobile) | 5.1.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
-| Ulefone Be Touch 2 | 5.1 | | | &#10004; | |
+| Ulefone Be Touch 2 | 5.1 | | | | &#10004; | |
