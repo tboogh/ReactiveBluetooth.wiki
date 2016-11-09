@@ -1,22 +1,12 @@
-Welcome to the ReactiveBluetooth wiki!
-
 | Device | Version | isOffloadedFilteringSupported | isMultipleAdvertismentSupported | scanSupported | isOffloadedScanBatchingSupported | advertiseSupport |
 | --- | --- | --- | --- | --- | --- | --- |
 | ASUS Nexus 7 - 2nd Gen (WiFi) | 6.0 |  |  |  |  |  |
 | LG Nexus 5 | 6.0 | | | | | 
 | Elephone P7000 | 5.0 | &#10004; | &#10004; | &#10004; | | &#10004; |
-| HTC One M9 (AT&T) | 5.0.2 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
-| HTC One M9 (Verizon) | 5.0.2 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
-| LG G Flex2 (Sprint) | 5.0.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
 | LG G3 (AT&T) | 5.0.1 | | | &#10004; | |
-| LG G3 (Sprint) | 5.0.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
-| LG G4 (Verizon) | 5.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
 | LG Nexus 5 | 5.0.1 | | &#10004;  | | 
-| LG V10 (AT&T) | 5.1.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
-| LG V10 (T-Mobile) | 5.1.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
 | Mlais M7 | 5.0 | &#10004; | &#10004; | &#10004; | | &#10004; |
 | Motorola DROID Turbo (Verizon) | 5.1 | | | &#10004; | | &#10004; |
-| Motorola DROID Turbo 2 (Verizon) | 5.1.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
 | Motorola Moto E - 2nd Gen | 5.0.2 | | | &#10004; | | &#10004; |
 | Motorola Moto G - 2nd Gen | 5.0.2 | | | &#10004; | | &#10004; |
 | Motorola Moto G - 3rd Gen | 5.1.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
@@ -25,19 +15,15 @@ Welcome to the ReactiveBluetooth wiki!
 | Samsung Galaxy A5 | 5.0.2 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
 | Samsung Galaxy E5 | 5.1.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
 | Samsung Galaxy Note 3 (Sprint) | 5.0 | &#10004; | | &#10004; | | |
-| Samsung Galaxy Note 4 (AT&T) | 5.0.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
-| Samsung Galaxy Note 4 (Verizon) | 5.0.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
-| Samsung Galaxy Note5 (AT&T) | 5.1.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
-| Samsung Galaxy Note5 (T-Mobile) | 5.1.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
+
 | Samsung Galaxy S4 (AT&T) | 5.0.1 | | | &#10004; | | |
 | Samsung Galaxy S4 (Verizon) | 5.0.1 | | | &#10004; | | |
-| Samsung Galaxy S5 (Sprint) | 5.0 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
-| Samsung Galaxy S6 (Verizon) | 5.0.2 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
-| Samsung Galaxy S6 Edge (Verizon) | 5.0.2 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
-| Samsung Galaxy S6 Edge+ (AT&T) | 5.1.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
-| Samsung Galaxy S6 Edge+ (T-Mobile) | 5.1.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
+
 | Ulefone Be Touch 2 | 5.1 | | | | &#10004; | |
 
+Devices with complete support
+| Device | Version | 
+| --- | --- |
 | HTC One A9 (Unlocked) | 6.0.1 |
 | Huawei Nexus 6P | 6.0 |
 | LG Nexus 5X | 6.0 |
@@ -49,3 +35,20 @@ Welcome to the ReactiveBluetooth wiki!
 | Samsung Galaxy S7 (T-Mobile) | 6.0.1 |
 | Samsung Galaxy S7 Edge (AT&T) | 6.0.1 |
 | Samsung Galaxy S7 Edge (T-Mobile) | 6.0.1 |
+| HTC One M9 (AT&T) | 5.0.2 |
+| HTC One M9 (Verizon) | 5.0.2 |
+| LG G Flex2 (Sprint) | 5.0.1 |
+| LG G3 (Sprint) | 5.0.1 |
+| LG G4 (Verizon) | 5.1 |
+| LG V10 (AT&T) | 5.1.1 |
+| LG V10 (T-Mobile) | 5.1.1 |
+| Motorola DROID Turbo 2 (Verizon) | 5.1.1 |
+| Samsung Galaxy S5 (Sprint) | 5.0 |
+| Samsung Galaxy S6 (Verizon) | 5.0.2 |
+| Samsung Galaxy S6 Edge (Verizon) | 5.0.2 |
+| Samsung Galaxy S6 Edge+ (AT&T) | 5.1.1 |
+| Samsung Galaxy S6 Edge+ (T-Mobile) | 5.1.1 |
+| Samsung Galaxy Note 4 (AT&T) | 5.0.1 |
+| Samsung Galaxy Note 4 (Verizon) | 5.0.1 |
+| Samsung Galaxy Note5 (AT&T) | 5.1.1 |
+| Samsung Galaxy Note5 (T-Mobile) | 5.1.1 |
