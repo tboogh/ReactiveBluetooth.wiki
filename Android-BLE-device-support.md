@@ -15,7 +15,6 @@ Welcome to the ReactiveBluetooth wiki!
 | Samsung Galaxy S7 (T-Mobile) | 6.0.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
 | Samsung Galaxy S7 Edge (AT&T) | 6.0.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
 | Samsung Galaxy S7 Edge (T-Mobile) | 6.0.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
-| Device | Version | isOffloadedFilteringSupported | isMultipleAdvertismentSupported | scanSupported | isOffloadedScanBatchingSupported | advertiseSupport |
 | Elephone P7000 | 5.0 | &#10004; | &#10004; | &#10004; | | &#10004; |
 | HTC One M9 (AT&T) | 5.0.2 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
 | HTC One M9 (Verizon) | 5.0.2 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
