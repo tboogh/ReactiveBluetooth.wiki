@@ -3,18 +3,7 @@ Welcome to the ReactiveBluetooth wiki!
 | Device | Version | isOffloadedFilteringSupported | isMultipleAdvertismentSupported | scanSupported | isOffloadedScanBatchingSupported | advertiseSupport |
 | --- | --- | --- | --- | --- | --- | --- |
 | ASUS Nexus 7 - 2nd Gen (WiFi) | 6.0 |  |  |  |  |  |
-| HTC One A9 (Unlocked) | 6.0.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
-| Huawei Nexus 6P | 6.0 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
 | LG Nexus 5 | 6.0 | | | | | 
-| LG Nexus 5X | 6.0 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
-| Motorola Moto G - 2nd Gen | 6.0 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
-| Motorola Nexus 6 | 6.0 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
-| Samsung Galaxy A5 | 6.0.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
-| Samsung Galaxy S5 (Sprint) | 6.0.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
-| Samsung Galaxy S7 (AT&T) | 6.0.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
-| Samsung Galaxy S7 (T-Mobile) | 6.0.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
-| Samsung Galaxy S7 Edge (AT&T) | 6.0.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
-| Samsung Galaxy S7 Edge (T-Mobile) | 6.0.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
 | Elephone P7000 | 5.0 | &#10004; | &#10004; | &#10004; | | &#10004; |
 | HTC One M9 (AT&T) | 5.0.2 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
 | HTC One M9 (Verizon) | 5.0.2 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
@@ -48,3 +37,15 @@ Welcome to the ReactiveBluetooth wiki!
 | Samsung Galaxy S6 Edge+ (AT&T) | 5.1.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
 | Samsung Galaxy S6 Edge+ (T-Mobile) | 5.1.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
 | Ulefone Be Touch 2 | 5.1 | | | | &#10004; | |
+
+| HTC One A9 (Unlocked) | 6.0.1 |
+| Huawei Nexus 6P | 6.0 |
+| LG Nexus 5X | 6.0 |
+| Motorola Moto G - 2nd Gen | 6.0 |
+| Motorola Nexus 6 | 6.0 |
+| Samsung Galaxy A5 | 6.0.1 |
+| Samsung Galaxy S5 (Sprint) | 6.0.1 |
+| Samsung Galaxy S7 (AT&T) | 6.0.1 |
+| Samsung Galaxy S7 (T-Mobile) | 6.0.1 |
+| Samsung Galaxy S7 Edge (AT&T) | 6.0.1 |
+| Samsung Galaxy S7 Edge (T-Mobile) | 6.0.1 |
