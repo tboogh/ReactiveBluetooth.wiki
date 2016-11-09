@@ -15,13 +15,12 @@
 | Samsung Galaxy A5 | 5.0.2 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
 | Samsung Galaxy E5 | 5.1.1 | &#10004; | &#10004; | &#10004; | &#10004; | &#10004; |
 | Samsung Galaxy Note 3 (Sprint) | 5.0 | &#10004; | | &#10004; | | |
-
 | Samsung Galaxy S4 (AT&T) | 5.0.1 | | | &#10004; | | |
 | Samsung Galaxy S4 (Verizon) | 5.0.1 | | | &#10004; | | |
-
 | Ulefone Be Touch 2 | 5.1 | | | | &#10004; | |
 
 Devices with complete support
+
 | Device | Version | 
 | --- | --- |
 | HTC One A9 (Unlocked) | 6.0.1 |
